@@ -15,10 +15,6 @@ If you have the Exact same/similar Hardware configuration as like me you can use
 - ***Hyper X - 32 GB 2400 MHz DDR4 RAM*** https://amzn.to/30WUap3 <br/>
 - ***Samsung 970 Evo Plus 500GB SSD for Storage*** https://amzn.to/3c0ByLl <br/>
 - ***LG 27UL850-W 4K VESA HDR400 Monitor***  https://amzn.to/30WC6LN<br/>
- 
- # Donate Me!!!<br/>
-Consider Donating this will tremendously helpful for me
-https://paypal.me/SanjayRavindran?locale.x=en_GB<br/>
 
 # Youtube Link<br/>
 I have posted my NUC Hackintosh running Big Sur 11.1 on my youtube channel.<br/>
